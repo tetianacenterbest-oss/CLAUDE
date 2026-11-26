@@ -1,0 +1,7 @@
+# Великі файли, які ставляться скриптом заново
+tools/whisper.cpp/
+remotion/node_modules/
+remotion/out/
+*.mp4
+*.mov
+*.wav
